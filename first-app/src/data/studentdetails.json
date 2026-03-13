@@ -1,0 +1,48 @@
+[{
+    "id":1,
+    "name":"Vishalini",
+    "course":"CSBS",
+    "rollNo":"24UGCBS00038",
+    "duration":"2024-2028",
+    "regNo":"710724244063"
+},
+{
+    "id":2,
+    "name":"Sanjana",
+    "course":"CSBS",
+   " rollNo":"24UGCBS00046",
+    "duration":"2024-2028",
+    "regNo":"710724244064"
+},
+{
+    "id":3,
+    "name":"Santhiya Srinithi",
+    "course":"CSBS",
+    "rollNo":"24UGCBS00058",
+    "duration":"2024-2028",
+    "regNo":"710724244054"
+},
+{
+    "id":4,
+    "name":"Samrutha Sree",
+    "course":"CSBS",  
+    "rollNo":"24UGCBS00017",
+    "duration":"2024-2028",
+    "regNo":"710724244050"
+},
+{
+    "id":5,
+    "name":"Anushri",
+    "course":"CSBS",
+    "rollNo":"24UGCBS00028",
+    "duration":"2024-2028",
+    "regNo":"710724244005"
+},
+{
+    "id":6,
+   " name":"Harini",
+    "course":"CSBS",
+    "rollNo":"24UGCBS00059",
+    "duration":"2024-2028",
+    "regNo":"710724244018"
+}]

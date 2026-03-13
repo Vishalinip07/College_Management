@@ -1,0 +1,30 @@
+.styledTable{
+  border-collapse: collapse;
+  width:90%;
+  margin:auto;
+  font-size:16px;
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.styledTable thead{
+  background:#4f46e5;
+  color:white;
+}
+
+.styledTable th,
+.styledTable td{
+  padding:12px 15px;
+  text-align:center;
+}
+
+.styledTable tbody tr:nth-child(even){
+  background:#f3f4f6;
+}
+
+.styledTable tbody tr:hover{
+  background:#e0e7ff;
+  transition:0.3s;
+}
